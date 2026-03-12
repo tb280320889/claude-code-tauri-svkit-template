@@ -1,0 +1,30 @@
+[submodule "external/claude-code-tauri-skills"]
+	path = external/claude-code-tauri-skills
+	url = https://github.com/dchuk/claude-code-tauri-skills
+[submodule "external/claude-code-skills"]
+	path = external/claude-code-skills
+	url = https://github.com/kaykay0201/claude-code-skills
+[submodule "external/capax"]
+	path = external/capax
+	url = https://github.com/hipotures/capax
+[submodule "external/sveltekit-svelte5-tailwind-skill"]
+	path = external/sveltekit-svelte5-tailwind-skill
+	url = https://github.com/claude-skills/sveltekit-svelte5-tailwind-skill
+[submodule "external/superpowers"]
+	path = external/superpowers
+	url = https://github.com/obra/superpowers
+[submodule "external/everything-claude-code"]
+	path = external/everything-claude-code
+	url = https://github.com/affaan-m/everything-claude-code
+[submodule "external/pvliesdonk-agents-md"]
+	path = external/pvliesdonk-agents-md
+	url = https://github.com/pvliesdonk/agents.md
+[submodule "external/taste-skill"]
+	path = external/taste-skill
+	url = https://github.com/Leonxlnx/taste-skill
+[submodule "external/ui-ux-pro-max-skill"]
+	path = external/ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+[submodule "external/rust-skills"]
+	path = external/rust-skills
+	url = https://github.com/ZhangHanDong/rust-skills.git

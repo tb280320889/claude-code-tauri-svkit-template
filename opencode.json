@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "AGENTS.md",
+    "skills/README.md"
+  ],
+  "mcpServers": {
+    "github": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@github/mcp-server"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "<your-github-pat>"
+      }
+    }
+  },
+  "permission": {
+    "skill": {
+      "*": "allow",
+      "experimental-*": "ask",
+      "deploy-*": "ask",
+      "internal-*": "deny"
+    }
+  }
+}
